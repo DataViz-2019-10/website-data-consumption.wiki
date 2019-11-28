@@ -1,4 +1,3 @@
-Brainstorming : 
+Brainstorming :
 
-
-
+[[img/brainstorming.png]]
