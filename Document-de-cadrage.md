@@ -12,9 +12,12 @@ Les 3 tâches que notre projet permettra d'effectuer (car elles apportent les r�
 * Comparer la consommation d'un site à la moyenne des sites similaires
 
 # Sources de données choisies
-- Lister les sources de données identifiées, pour chacune identifier leur intérêt principal et leurs limites potentielles. Clarifier si vous souhaitez en fusionner plusieurs ou pensez privilégier une en particulier. En cas de surprise/problème imprévu lié aux données, quel est votre plan de secours ?
+- Lister les sources de données identifiées, pour chacune identifier leur intérêt principal et leurs limites potentielles. Clarifier si vous souhaitez en fusionner plusieurs ou pensez privilégier une en particulier. En cas de surprise/problème imprévu lié aux données, quel est votre plan de secours ?  
+  * N'ayant pas trouvé de jeu de données pertinent, nous avons décidé de le construire nous même. Pour cela nous exportons les données de l'inspecteur d'un navigateur en json, après du pré-traitement nous sommes capables d'exploiter ces données avec D3. 
+
 - Travaux important liés au projet
-- Lister 3 projets liés au votre, par exemple : des projets avec des jeux de données similaires, des projets proposant des techniques de visualisation que vous trouvez intéressantes, des articles scientifiques présentant une technique ou une description du problème qui vous sera utile... Pour chaque travail, expliquer en quoi il vous semble intéressant par rapport à votre projet, et en quoi il pourrait être amélioré.
+- Lister 3 projets liés au votre, par exemple : des projets avec des jeux de données similaires, des projets proposant des techniques de visualisation que vous trouvez intéressantes, des articles scientifiques présentant une technique ou une description du problème qui vous sera utile... Pour chaque travail, expliquer en quoi il vous semble intéressant par rapport à votre projet, et en quoi il pourrait être amélioré.  
+  * __Data consumption of popular video & audio streaming apps compared__ _par muvi.com_ : Compare les consommations des différents sites de streaming audio et vidéo. Ces visualisations sont simples et efficaces, mais de grosses différences affichées sont en fait expliqué par un écart de qualité de streaming mais cela n'est décrit que dans le texte en dessous, il aurait été mieux de l'indiquer directement sur le graphique. Cette visualisation est statique, elle aurait pu être améliorée en étant dynamique, avec tout simplement des tooltips par exemple. https://www.muvi.com/blogs/comparison-data-consumption-favorite-audio-video-streaming-apps.html 
 
 # Organisation
 - Quels moyens de communications avez vous mis en place (email, tracking github, slack...) ?
