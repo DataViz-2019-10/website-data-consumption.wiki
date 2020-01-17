@@ -51,3 +51,7 @@ Et enfin plus d'informations lorsqu'on bouge un slider, au début le tooltip ne 
 Puis le choix à été fait de garder l'information au dessus de chacun des sliders :
 
 ![](img/toolti_range_2.png)
+
+Pour enfin arriver à une visualisation finale :
+
+![](img/group10-teaser.png)
