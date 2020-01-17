@@ -18,26 +18,36 @@ Il nous était possible avec jekyll d'intégrer facilement les visualisations de
 
 Pour la première visualisation du ranking des sites, nous avons commencé sur [blockbuilder](https://bl.ocks.org/pierreelliott/4152df6e66f6e9386ca439922b78cd02/ef1cc2c4f9c58626a42a6f2b0d2ac329759096bb) avec une vue pour les différentes catégories et l'affichage des sites :
 
-![](img/ranking_1.jpg)
+![](img/ranking_1.png)
 
 On retrouve aussi une première visualisation pour la vue de comparaison, toujours sur [blockbuilder](https://bl.ocks.org/pierreelliott/83aabd3640a5fc3effd1734a101aabd2/fa8a151781524f64e4aaec2e681ccc59565c8b52) :
 
-![](img/compare_1.jpg)
+![](img/compare_1.png)
 
 Nous avons commencé à partir de là de réunir les différentes parties (les visualisations et le site web) :
 
-![](expand_navigation.png)
+![](img/expand_navigation_1.png)
 
 Et enfin commencer à rajouter un peu de *style* aux élements html, comme les *checkboxes* ou les *buttons* :
 
-![](expand_navigation_2.png)
+![](img/expand_navigation_2.png)
 
 Et avec un meilleur affichage des données on avait la première visualisation de ranking affichée sur le site web :
 
-![](ranking_print.png)
+![](img/ranking_print.png)
 
 Vient après l'ajout de fonctionnalités supplémentaires, comme la comparaison par catégories :
 
-![](cat_ranking.png)
+![](img/cat_ranking.png)
 
+Puis la réinitialisation des sliders
 
+![](img/reset_sliders.png)
+
+Et enfin plus d'informations lorsqu'on bouge un slider, au début le tooltip ne s'affichait seulement que quand la souris se trouvait au dessus du slider :
+
+![](img/toolti_range_1.png)
+
+Puis le choix à été fait de garder l'information au dessus de chacun des sliders :
+
+![](img/toolti_range_2.png)
